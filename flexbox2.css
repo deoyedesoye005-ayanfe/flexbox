@@ -1,0 +1,15 @@
+section{
+    box-sizing: border-box;
+    padding: 0px;
+    margin: 0px;
+}
+h1{
+    font-size: 80px;
+    background-color: red;
+}
+.flexbox{
+    display: flex;
+    background-color: gray;
+    gap: 40px;
+    border-radius: 20px;
+}
